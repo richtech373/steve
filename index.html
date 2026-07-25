@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephano Richard | IT Student & Cybersecurity Enthusiast</title>
+  <meta name="description" content="Personal blog of Stephano Richard — IT Student, Cybersecurity Enthusiast, Ethical Hacker, and Digital Forensics Analyst." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="dark-mode">
+
+  <!-- ─── NAVBAR ─── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>SR<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span> Available for Internships
+      </div>
+      <h1 class="hero-name">
+        <span class="greeting">Hello, I'm</span>
+        <span class="name-text">Stephano Richard</span>
+      </h1>
+      <div class="hero-tagline">
+        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-sub">
+        IT Student at <span class="highlight">Institute of Accountancy Arusha</span> — passionate about
+        cybersecurity, ethical hacking, digital forensics, and building real-world solutions.
+      </p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary">
+          <i class="fas fa-user"></i> About Me
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <i class="fas fa-paper-plane"></i> Contact Me
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">11+</span><span class="stat-label">Skills</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">IAA</span><span class="stat-label">Institution</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 // About</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <i class="fas fa-user-shield avatar-icon"></i>
+            </div>
+          </div>
+          <div class="avatar-badge">
+            <i class="fas fa-shield-halved"></i> Cyber Enthusiast
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm <strong>Stephano Richard</strong>, an Information Technology student at the
+            <strong>Institute of Accountancy Arusha (IAA)</strong>, Tanzania. My academic journey
+            has given me a strong foundation in programming, networking, and systems administration —
+            but my true passion goes beyond the classroom.
+          </p>
+          <p>
+            I have a deep enthusiasm for <strong>cybersecurity</strong>, <strong>ethical hacking</strong>,
+            <strong>web development</strong>, and <strong>artificial intelligence</strong>. I thrive on
+            solving complex problems through code, exploring vulnerabilities to strengthen defences,
+            and continuously learning the latest technologies that shape our digital world.
+          </p>
+          <p>
+            My goal is to become a highly skilled <strong>Cybersecurity Expert</strong> and
+            <strong>Digital Forensics Analyst</strong> — someone who can break into systems
+            to find weaknesses, and investigate digital crime scenes to uncover the truth.
+            Every line of code I write is a step toward that vision.
+          </p>
+          <div class="about-tags">
+            <span class="tag"><i class="fas fa-shield-halved"></i> Cybersecurity</span>
+            <span class="tag"><i class="fas fa-terminal"></i> Ethical Hacking</span>
+            <span class="tag"><i class="fas fa-magnifying-glass"></i> Forensics</span>
+            <span class="tag"><i class="fas fa-robot"></i> AI</span>
+            <span class="tag"><i class="fas fa-network-wired"></i> Networking</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 // Skills</span>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-html5 skill-icon html"></i>
+            <span class="skill-name">HTML5</span>
+            <span class="skill-pct">90%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="90"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-css3-alt skill-icon css"></i>
+            <span class="skill-name">CSS3</span>
+            <span class="skill-pct">85%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-js skill-icon js"></i>
+            <span class="skill-name">JavaScript</span>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-php skill-icon php"></i>
+            <span class="skill-name">PHP</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-python skill-icon python"></i>
+            <span class="skill-name">Python</span>
+            <span class="skill-pct">72%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="72"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-database skill-icon mysql"></i>
+            <span class="skill-name">MySQL</span>
+            <span class="skill-pct">75%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="75"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-dragon skill-icon kali"></i>
+            <span class="skill-name">Kali Linux</span>
+            <span class="skill-pct">68%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="68"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-linux skill-icon linux"></i>
+            <span class="skill-name">Linux</span>
+            <span class="skill-pct">78%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="78"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-network-wired skill-icon net"></i>
+            <span class="skill-name">Networking</span>
+            <span class="skill-pct">70%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fas fa-shield-halved skill-icon cyber"></i>
+            <span class="skill-name">Cybersecurity</span>
+            <span class="skill-pct">65%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="65"></div></div>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fab fa-git-alt skill-icon git"></i>
+            <span class="skill-name">Git &amp; GitHub</span>
+            <span class="skill-pct">80%</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 // Projects</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-hotel"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="Live Demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Room &amp; House Booking System</h3>
+          <p class="project-desc">
+            A full-featured web application for managing property listings, reservations, and
+            availability. Built with PHP, MySQL, HTML, CSS, and JavaScript.
+          </p>
+          <div class="project-tags">
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>CSS</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-wallet"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="Live Demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Cash Tracking &amp; Expense Control System</h3>
+          <p class="project-desc">
+            A personal finance management tool that helps users track income, monitor expenditure,
+            and generate financial reports with visual summaries.
+          </p>
+          <div class="project-tags">
+            <span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-id-card"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" aria-label="Live Demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-desc">
+            A responsive personal portfolio showcasing projects, skills, and contact information.
+            Designed with modern UI principles and smooth animations.
+          </p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-shield-halved"></i></div>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Cybersecurity Practice Projects</h3>
+          <p class="project-desc">
+            A collection of hands-on cybersecurity labs and CTF challenges covering network scanning,
+            vulnerability assessment, penetration testing, and ethical hacking techniques using Kali Linux.
+          </p>
+          <div class="project-tags">
+            <span>Kali Linux</span><span>Python</span><span>Networking</span><span>CTF</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EDUCATION ─── -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 // Education</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date"><i class="fas fa-calendar"></i> 2023 – Present</span>
+              <span class="timeline-badge">Current</span>
+            </div>
+            <h3 class="timeline-title">Diploma in Information Technology</h3>
+            <h4 class="timeline-sub">Institute of Accountancy Arusha (IAA) — Arusha, Tanzania</h4>
+            <p class="timeline-desc">
+              Pursuing a Diploma in IT with focus areas including programming, database
+              management, networking, and information systems. Actively participating in technical
+              workshops, cybersecurity clubs, and collaborative projects to build real-world skills.
+            </p>
+            <div class="timeline-tags">
+              <span>Programming</span>
+              <span>Database Management</span>
+              <span>Networking</span>
+              <span>Information Systems</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CAREER GOALS ─── -->
+  <section class="section" id="career">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 // Goals</span>
+        <h2 class="section-title">Career Goals</h2>
+        <p class="section-sub">Where I'm headed — fuelled by curiosity and relentless learning.</p>
+      </div>
+      <div class="career-grid">
+
+        <div class="career-card">
+          <div class="career-num">01</div>
+          <div class="career-icon"><i class="fas fa-crosshairs"></i></div>
+          <h3 class="career-title">Penetration Tester</h3>
+          <p class="career-desc">
+            My primary career goal is to become a certified ethical hacker and professional
+            penetration tester. I aim to help organisations identify and fix security vulnerabilities
+            before malicious actors can exploit them — turning knowledge of attack techniques into
+            a shield for digital infrastructure.
+          </p>
+          <div class="career-skills">
+            <span>OSCP</span><span>CEH</span><span>Kali Linux</span><span>Metasploit</span><span>Burp Suite</span><span>Nmap</span><span>Wireshark</span>
+          </div>
+        </div>
+
+        <div class="career-card">
+          <div class="career-num">02</div>
+          <div class="career-icon"><i class="fab fa-python"></i></div>
+          <h3 class="career-title">Python Developer</h3>
+          <p class="career-desc">
+            I plan to deepen my Python expertise to build automation tools, security scripts,
+            data analysis pipelines, and AI-driven applications. Python is the backbone of both
+            cybersecurity tooling and modern AI — mastering it unlocks both worlds.
+          </p>
+          <div class="career-skills">
+            <span>Automation</span><span>Security Scripts</span><span>AI/ML</span><span>APIs</span>
+          </div>
+        </div>
+
+        <div class="career-card">
+          <div class="career-num">03</div>
+          <div class="career-icon"><i class="fas fa-magnifying-glass"></i></div>
+          <h3 class="career-title">Digital Forensics Analyst</h3>
+          <p class="career-desc">
+            I aspire to master digital forensics — investigating cybercrimes, recovering evidence
+            from digital devices, and analysing compromised systems. Using tools like Autopsy,
+            I aim to help organisations and law enforcement understand what happened after a breach
+            and build stronger defences.
+          </p>
+          <div class="career-skills">
+            <span>Autopsy</span><span>Disk Imaging</span><span>Memory Analysis</span><span>Incident Response</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 // Contact</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-sub">Have a project, opportunity, or just want to say hi? My inbox is open.</p>
+      </div>
+      <div class="contact-grid">
+
+        <a href="mailto:stephano@example.com" class="contact-card">
+          <div class="contact-icon email-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value">stephano@example.com</span>
+          </div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <a href="https://github.com/richtech" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon github-icon"><i class="fab fa-github"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">GitHub</span>
+            <span class="contact-value">github.com/richtech</span>
+          </div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon linkedin-icon"><i class="fab fa-linkedin-in"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">LinkedIn</span>
+            <span class="contact-value">linkedin.com/in/stephano-richard</span>
+          </div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <a href="https://t.me/stephano_richard" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon telegram-icon"><i class="fab fa-telegram-plane"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">Telegram</span>
+            <span class="contact-value">@stephano_richard</span>
+          </div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+
+        <a href="https://wa.me/255745375940" target="_blank" rel="noopener" class="contact-card">
+          <div class="contact-icon whatsapp-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="contact-info">
+            <span class="contact-label">WhatsApp</span>
+            <span class="contact-value">+255 745 375 940</span>
+          </div>
+          <i class="fas fa-arrow-right contact-arrow"></i>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>SR<span class="logo-bracket">/&gt;</span>
+        </a>
+        <p>Building the future, one commit at a time.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:stephanor834@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/richtech" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://t.me/stephano_richard" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://wa.me/255745375940" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Stephano Richard. All Rights Reserved.</p>
+      <p class="footer-craft">Crafted with <i class="fas fa-heart"></i> in Arusha, Tanzania</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
